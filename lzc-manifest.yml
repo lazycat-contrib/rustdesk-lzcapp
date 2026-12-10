@@ -27,8 +27,8 @@ application:
 services:
   rustdeskserver:
     # czyt/rustdesk-server-s6:v0.2.28
-    # upstream: docker.io/czyt/rustdesk-server-s6:v0.2.67
-    image: registry.lazycat.cloud/czyt/czyt/rustdesk-server-s6:ed4cafacd1f2220f
+    # upstream: docker.io/czyt/rustdesk-server-s6:v0.2.68
+    image: registry.lazycat.cloud/czyt/czyt/rustdesk-server-s6:f20578c069bfac9b
     network_mode: host
     environment:
       - ENCRYPTED_ONLY=1
